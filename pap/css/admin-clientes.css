@@ -1,0 +1,23 @@
+        :root { color-scheme: dark; --bg: #090909; --panel: #111; --red: #ed1025; --text: #f5f5f5; --muted: #b9b9b9; --line: #292929; }
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 26px 16px; background: var(--bg); color: var(--text); font: 15px/1.5 Arial, Helvetica, sans-serif; }
+        main { width: min(100%, 1120px); margin: 0 auto; }
+        h1 { margin: 0 0 8px; }
+        p { color: var(--muted); }
+        a { color: #fff; }
+        .back { display: inline-block; margin-bottom: 20px; color: var(--muted); }
+        .notice { margin: 15px 0; padding: 12px; border: 1px solid #276443; border-radius: 8px; background: #10251a; color: #b9f1ce; }
+        .notice.error { border-color: #74313b; background: #2a1115; color: #ffc0c7; }
+        .table-wrap { overflow-x: auto; margin-top: 20px; border: 1px solid var(--line); border-radius: 10px; }
+        table { width: 100%; min-width: 760px; border-collapse: collapse; background: var(--panel); }
+        th, td { padding: 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+        th { color: var(--muted); }
+        input, select, button { min-height: 38px; padding: 0 9px; border: 1px solid var(--line); border-radius: 6px; background: #090909; color: #fff; font: inherit; }
+        input { width: 100%; }
+        button { border-color: var(--red); background: var(--red); cursor: pointer; }
+        .edit-form { display: grid; grid-template-columns: minmax(140px, 1fr) minmax(180px, 1.4fr) 120px auto; gap: 8px; min-width: 600px; }
+        .empty { color: var(--muted); }
+        .create-form { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(180px, 1.4fr) minmax(180px, 1.2fr) auto; gap: 8px; align-items: end; padding: 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); }
+        .create-form label { display: grid; gap: 5px; color: var(--muted); font-size: 13px; }
+        @media (max-width: 760px) { .create-form { grid-template-columns: 1fr; } }
+    
